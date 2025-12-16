@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queue Killer - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <div class="container">
+    <div class="row">
+<h1 class="h0">Admin</h1>      <a href="login.html">Back</a>
+    </div>
+
+    <p class="small">
+      Service: <b id="adminService">University Canteen</b> •
+      Status: <b id="adminStatus">Active</b>
+    </p>
+
+    <div class="card">
+      <div class="row"><span class="small">Now serving</span><b id="adminNowServing">#12</b></div>
+      <div class="row"><span class="small">Next ticket</span><b id="adminNext">#13</b></div>
+      <div class="row"><span class="small">Queue size</span><b id="adminQueueSize">5</b></div>
+    </div>
+
+    <button id="callNextBtn">Call Next</button>
+    <br><br>
+    <button class="secondary" id="skipBtn">Skip</button>
+    <br><br>
+    <button class="danger" id="pauseBtn">Pause / Resume</button>
+    <br><br>
+    <button class="secondary" id="resetBtn">Reset Demo Data</button>
+
+    <hr>
+    <div class="small">Demo uses localStorage to simulate queue updates.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

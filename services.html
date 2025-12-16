@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queue Killer - Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+<h1 class="h0">Services</h1>      <a href="login.html">Back</a>
+    </div>
+    <p class="small">Choose where you want to join the queue.</p>
+
+    <div class="card" onclick="location.href='queue.html?service=canteen'">
+      <div class="row">
+        <b>University Canteen</b>
+        <span class="badge">Open</span>
+      </div>
+      <div class="small">Avg wait: ~10 min • Fast moving</div>
+    </div>
+
+    <div class="card" onclick="location.href='queue.html?service=doctor'">
+      <div class="row">
+        <b>Campus Doctor</b>
+        <span class="badge">Open</span>
+      </div>
+      <div class="small">Avg wait: ~20 min • Slots limited</div>
+    </div>
+
+    <div class="card" onclick="location.href='queue.html?service=advisor'">
+      <div class="row">
+        <b>Academic Advisor</b>
+        <span class="badge">Limited</span>
+      </div>
+      <div class="small">Slots end at 16:00 • Appointment style</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

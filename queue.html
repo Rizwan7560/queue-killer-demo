@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queue Killer - Queue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="queue">
+  <div class="container">
+    <div class="row">
+      <h1 class="h0">Queue Status</h1>
+      <a href="services.html">Back</a>
+    </div>
+
+    <p class="small">
+      Service: <b id="serviceName">University Canteen</b>
+      &nbsp; <span class="badge" id="pausedBadge" style="display:none;">Paused</span>
+    </p>
+
+    <div class="card">
+      <div class="row"><span class="small">Now serving</span><b id="nowServing">#12</b></div>
+      <div class="row"><span class="small">People waiting</span><b id="peopleWaiting">5</b></div>
+      <div class="row"><span class="small">Estimated wait</span><b id="eta">10 min</b></div>
+    </div>
+
+    <button id="bookBtn">Book Slot</button>
+    <br><br>
+    <button class="secondary" onclick="location.href='services.html'">Change Service</button>
+
+    <hr>
+    <div class="small">Note: Demo uses local data (no backend).</div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
